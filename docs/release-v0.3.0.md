@@ -46,7 +46,7 @@ Additional assets:
 ## Install / Run
 
 ```bash
-git clone https://github.com/jiezeng2004-design/relay-forge.git
+git clone https://github.com/yistar04/relay-forge.git
 cd relay-forge
 node src/server.js
 ```
