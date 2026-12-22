@@ -3,7 +3,7 @@
 **零依赖、本地优先的 AI 编程网关** - 兼容 OpenAI / Anthropic 接口。
 RelayForge 可以把本地模型（Ollama / LM Studio）和云端 API providers 统一到 `http://127.0.0.1:18765/v1` 后面，并提供 combo 路由、fallback、请求隐私保护和轻量用量统计。
 
-[![CI](https://github.com/jiezeng2004-design/relay-forge/actions/workflows/ci.yml/badge.svg)](https://github.com/jiezeng2004-design/relay-forge/actions/workflows/ci.yml)
+[![CI](https://github.com/yistar04/relay-forge/actions/workflows/ci.yml/badge.svg)](https://github.com/yistar04/relay-forge/actions/workflows/ci.yml)
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Version](https://img.shields.io/badge/version-0.3.3-blue.svg)](package.json)
 [![Dependencies](https://img.shields.io/badge/dependencies-0-brightgreen.svg)]()

@@ -9,7 +9,7 @@ FROM node:20-alpine
 
 LABEL org.opencontainers.image.title="RelayForge" \
       org.opencontainers.image.description="Zero-dependency local-first AI coding gateway with combo routing, fallback, and OpenAI/Anthropic compatibility." \
-      org.opencontainers.image.source="https://github.com/jiezeng2004-design/relay-forge" \
+      org.opencontainers.image.source="https://github.com/yistar04/relay-forge" \
       org.opencontainers.image.licenses="MIT"
 
 WORKDIR /app

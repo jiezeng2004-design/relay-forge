@@ -14,7 +14,7 @@ Codex, opencode, Claude Code, CC Switch, and Cline to multiple LLM providers
 through user-controlled API-key routing, combo models, fallback strategies,
 privacy-first request logs, and lightweight usage analytics.
 
-Repository: https://github.com/jiezeng2004-design/relay-forge
+Repository: https://github.com/yistar04/relay-forge
 
 Latest GitHub Release tag: `v0.3.3`
 
@@ -76,7 +76,7 @@ From a fresh clone:
 
 ```powershell
 # Windows PowerShell
-git clone https://github.com/jiezeng2004-design/relay-forge.git
+git clone https://github.com/yistar04/relay-forge.git
 cd relay-forge
 npm.cmd run check
 npm.cmd run test:unit
@@ -92,7 +92,7 @@ by maintainers with their own provider keys.
 
 Public release evidence:
 
-- Latest release: https://github.com/jiezeng2004-design/relay-forge/releases/tag/v0.3.3
+- Latest release: https://github.com/yistar04/relay-forge/releases/tag/v0.3.3
 - Artifact: `relayforge-0.3.3.zip`
 - Checksum file: `relayforge-0.3.3.zip.sha256`
 
@@ -121,7 +121,7 @@ ChatGPT Pro / Codex-style access would help maintain the project by improving:
 
 ## Related Work
 
-RelayForge and [CodexJournal-Lite](https://github.com/jiezeng2004-design/CodexJournal-Lite)
+RelayForge and [CodexJournal-Lite](https://github.com/yistar04/CodexJournal-Lite)
 can complement each other in an AI-assisted coding workflow:
 
 - CodexJournal-Lite: coding history, local work memory, and review.
